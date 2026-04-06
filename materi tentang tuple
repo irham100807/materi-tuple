@@ -1,0 +1,67 @@
+# halo disini saya akan belajar tentang tuple.
+# uple adalah struktur data berbentuk urutan yang bersifat immutable (tetap) dan berurut
+# karena tuple bersifat immutable.tuple tidak bisa di tambah,di kurang , dan di ubah setelah di buat
+# langsung saja saya akan belajar tuple
+
+#  06-04-2026
+
+# =========================================
+
+# cara pembuatan tuple:
+# membuat tupe harus menggunakan ('isi','isi').tanda kurung dan koma untuk setiap data
+
+my_tuple=('Nama','Umur','Tinggi')
+
+# =========================================
+
+# cara memanggil tuple:
+# cara memanggil tuple mirip dengan list
+
+print(my_tuple)
+
+# dan kita juga dapat memanggil salah satu index saja
+
+print(my_tuple[0])
+
+# kita juga dapat melakukan slice'ing dnegan cara:
+print(my_tuple[0:3])#jadi di sini tuh maksud nya kita memanggil index ke 0 dan sebelum index ke 4 (item ke 1 sampai 3)
+
+# =============================================
+
+# di tuple kita juga dapat menggabungkan dengan list dengan cara:
+
+# membuat list:
+
+my_list=['irham',18,174,'CM']
+
+# menggunakan operator tambah +(membuat tuple baru):
+
+gabungan=my_tuple+tuple(my_list)
+
+print(gabungan)#meng output nilai dari variabel gabungan
+# kita juga dapat menggunakan perulangan
+
+for i in gabungan:
+    print(i)#output akan mengurutkan ke bawah
+    print(i, end=' ')#dengan end ='' output akan mengurutkan ke samping
+
+# menggunakan append (menambahkan tuple ke dalam list):
+
+# menggabungkan
+
+my_list.append(my_tuple)
+
+print(my_list)
+
+# menggunakan unpacking *(menggabungkan elemamn:)
+
+# gabungan : 
+
+menggabungan2 = [*my_list, *my_tuple]
+
+print(menggabungan2)
+
+
+# slesai semoga belajar saya hari ini bermanfaat untuk saya dan yang melihat ini amin
+
+
